@@ -1,0 +1,39 @@
+/* Overall Professional Theme */
+:root {
+  --primary-gold: #FFD700;
+  --dark-green: #004d40;
+}
+
+/* ڈیش بورڈ کے ڈبوں کو 2 کالمز میں کرنے کے لیے */
+.grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 12px !important;
+  padding: 10px !important;
+}
+
+/* تمام بٹنوں کو گولڈن اور چمکدار (VIP) بنانے کے لیے */
+button, .btn {
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%) !important;
+  color: #000 !important;
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  border: 1px solid rgba(255,255,255,0.3) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4) !important;
+  transition: transform 0.2s !important;
+}
+
+/* کارڈز کا ڈیزائن جو آپ نے تصویر میں دکھایا تھا */
+.card, [class*="bg-card"] {
+  background: #ffffff !important;
+  border-radius: 15px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05) !important;
+}
+
+/* بیلنس والے ڈبے کا خاص رنگ */
+.balance-card {
+  background: linear-gradient(135deg, #004d40 0%, #00796b 100%) !important;
+  color: white !important;
+}
